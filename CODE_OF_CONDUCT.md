@@ -1,6 +1,6 @@
 ## Funding
 
-This research work is partially funded by the following research projects,
+This research project is partially funded by the following European Union (EU) research grunts across,
 
 | Links                                                                                      | **European Union (EU)** Projects                                              | Country | Grant No. |
 | ------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------- | ------- | --------- |
